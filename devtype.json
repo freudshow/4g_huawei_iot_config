@@ -1,0 +1,17 @@
+{
+  "MainDevType": 6,
+  "DevType": 23,
+  "SubDevEnum": 23,
+  "ParameterTable": 42,
+  "RtdbTable": 41,
+  "UseJson": 1,
+  "GprsCardMode": 1,
+  "UpCommPort": 111,
+  "UpLedMode": 0,
+  "DownCommPort": 2,
+  "DownLedMode": 0,
+  "CanWriteFiles": 1,
+  "GprsCardMode_APN2": 1,
+  "Gprs_APN2_Enable": 1,
+  "Gprs_APN1_Enable": 1
+}

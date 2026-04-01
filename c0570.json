@@ -1,0 +1,32 @@
+{
+  "Pad": {
+    "AllDataReportInterval_s": 3600,
+    "SndNextFrameInterval_ms": 200,
+    "DataChangeReport": "YES",
+    "LogDataChangeReport": "YES",
+    "ProductKey": "E9361-C0",
+    "ClientId": "69c4ec15cbb0cf6bb94ad5cd_TEST_0_0_2026040106",
+    "UserName": "69c4ec15cbb0cf6bb94ad5cd_TEST",
+    "Password": "ecfc06b1bcd2b2169dede37d931ef26eaeba2583a66fbf85d00330cef5c1e429",
+    "DeviceId": "69c4ec15cbb0cf6bb94ad5cd_TEST",
+    "BrokerAddress": "0650785dde.st1.iotda-device.cn-north-4.myhuaweicloud.com",
+    "ServiceID": "BasicData",
+    "IpAddr": "117.78.5.125",
+    "IpPort": "1883",
+    "NetCard": "ccinet1",
+    "LolocaIp": "192.168.31.232",
+    "LocalNetmask": "255.255.255.0",
+    "LocalGW": "",
+    "YcTopic": "$oc/devices/69c4ec15cbb0cf6bb94ad5cd_TEST/sys/properties/report",
+    "YcTopicRep": "$oc/devices/69c4ec15cbb0cf6bb94ad5cd_TEST/sys/properties/report/result",
+    "YxTopic": "$oc/devices/69c4ec15cbb0cf6bb94ad5cd_TEST/sys/events/up",
+    "YxTopicRep": "$oc/devices/69c4ec15cbb0cf6bb94ad5cd_TEST/sys/events/down",
+    "SetTopic": "$oc/devices/69c4ec15cbb0cf6bb94ad5cd_TEST/sys/commands/request_id=",
+    "SetTopicReply": "$oc/devices/69c4ec15cbb0cf6bb94ad5cd_TEST/sys/commands/response/request_id="
+  },
+  "YCDataItem": [],
+  "YXDataItem": [],
+  "DDDataItem": [],
+  "YKDataItem": [],
+  "Para": []
+}
